@@ -34,3 +34,11 @@ The application helps users understand the environmental impact of their daily a
 -GitHub
 -Maven
 
+
+## Project Components
+This project consists of two components:
+1. CarbonPrediction: Java and Spring Boot application that accepts user inputs and provides carbon emission predictions.
+2. Prediction: Supporting repository containing the model-training component used by the Carbon Prediction system.
+
+## Related Repository
+Prediction- Model Training  https://github.com/Divya-1727/Prediction 
